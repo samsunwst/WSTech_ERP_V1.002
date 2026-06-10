@@ -1,36 +1,27 @@
 ```
-# Compiled and build artifacts
-*.dll
+# Build artifacts
+*.obj
 *.exe
+*.dll
 *.pdb
-*.config
-bin/
-obj/
-Debug/
-Release/
-
-# Dependencies
-packages/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
 *.user
-*.userosscache
+*.aps
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.exp
+*.lib
+*.so
+*.dylib
+
+# Visual Studio files
 *.suo
+*.userosscache
+*.sln.docstates
 *.userprefs
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Output directory
+bin/
+obj/
 ```
